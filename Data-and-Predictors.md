@@ -6,6 +6,8 @@ The data used in this project comes from the baseball database, which contains 3
 * Team_pitching_counts
 * Pitcher_counts
 
+Database was stored in MariaDB, for which a connector was imported into Python in order to work with the database using python script.
+
 ## Data preparation
 
 All rolling averages are calculated over a 20-day period. This was decided upon due to the somewhat streaky nature of baseball (that I am aware of; I am not a baseball expert, but this applies to most sports). I felt that 10 days might be too short of a period, but 20 might be better.
@@ -40,7 +42,4 @@ Data cleaning notes:
 * For some reason after calculating the rolling averages, I needed to convert all of the fields from decimal to double, otherwise I would get an error in python when it was time to plot the histogram. 
 
 An example of the decimal to double conversions in SQL is below:
-
-
-
 ![Screen Shot 2022-12-16 at 2 26 03 PM](https://user-images.githubusercontent.com/89935499/208199189-a4eeb552-b5b0-4763-b15f-8ae6ba5292a3.png)
