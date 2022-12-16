@@ -41,6 +41,7 @@ Data cleaning notes:
 * I also dropped any tied game scores, which was done in python.
 * For some reason after calculating the rolling averages, I needed to convert all of the fields from decimal to double, otherwise I would get an error in python when it was time to plot the histogram. 
 
-An example of the decimal to double conversions in SQL is below:
+Tables in the baseball database (including new tables created with the predictors used in this project):
 
-![Screen Shot 2022-12-16 at 2 26 03 PM](https://user-images.githubusercontent.com/89935499/208199189-a4eeb552-b5b0-4763-b15f-8ae6ba5292a3.png)
+
+![Screen Shot 2022-12-16 at 2 59 24 PM](https://user-images.githubusercontent.com/89935499/208202586-07dbdfda-6f96-4ff6-88a8-00a2db3bb9c7.png)
