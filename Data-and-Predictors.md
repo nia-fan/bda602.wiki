@@ -35,7 +35,8 @@ After this, I separated the features by home and away team. I joined the _game_ 
 After the initial analysis, I added temperature and wind as features, along with some differenced predictors (to be detailed more later). 
 
 Data cleaning notes: 
-* when joining the _boxscore_ table to get temperature and wind information, there was a value in wind that was “indoors” instead of a numerical mph value like the others in that column, so I just dropped that row. I also dropped any tied game scores, which was done in python.
+* When joining the _boxscore_ table to get temperature and wind information, there was a value in wind that was “indoors” instead of a numerical mph value like the others in that column, so I just dropped that row. 
+* I also dropped any tied game scores, which was done in python.
 * For some reason after calculating the rolling averages, I needed to convert all of the fields from decimal to double, otherwise I would get an error in python when it was time to plot the histogram. 
 
 An example of the decimal to double conversions in SQL is below:
