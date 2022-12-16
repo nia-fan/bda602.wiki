@@ -1,10 +1,12 @@
+## Overview
+
 The data used in this project comes from the baseball database, which contains 30 tables containing data from 2007-2012, including everything from pregame betting odds for the game to team batting or pitching specific stats. The tables I used for this project are: 
 * Game
 * Team_batting_counts
 * Team_pitching_counts
 * Pitcher_counts
 
-_## Data preparation_
+## Data preparation
 
 All rolling averages are calculated over a 20-day period. This was decided upon due to the somewhat streaky nature of baseball (that I am aware of; I am not a baseball expert, but this applies to most sports). I felt that 10 days might be too short of a period, but 20 might be better.
 
