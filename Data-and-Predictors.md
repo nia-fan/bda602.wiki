@@ -6,7 +6,7 @@ The data used in this project comes from the baseball database, which contains 3
 * Team_pitching_counts
 * Pitcher_counts
 
-Database was stored in MariaDB, for which a connector was imported into Python in order to work with the database using python script.
+Database was loaded into MariaDB, for which a connector was imported into Python in order to work with the database using python script.
 
 ## Data preparation
 
