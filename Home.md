@@ -1,0 +1,2 @@
+# # Overview
+The purpose of this project is to use baseball data from 2007-2012 to fit a machine learning model that can predict whether the home team wins. After examining the available data, I determined which predictors might be the most useful for the task. The next steps were data conversions and feature engineering. Lastly, I built a few models and evaluated them. Each step will be detailed in further depth in the sections below. 
