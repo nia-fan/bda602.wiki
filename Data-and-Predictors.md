@@ -3,8 +3,8 @@
 The data used in this project comes from the baseball database, which contains 30 tables containing data from 2007-2012, including everything from pregame betting odds for the game to team batting or pitching specific stats. The tables I used for this project are: 
 * Game
 * Team_batting_counts
-* Team_pitching_counts
 * Pitcher_counts
+* boxscore
 
 Database was loaded into MariaDB, for which a connector was imported into Python in order to work with the database using python script.
 
