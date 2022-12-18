@@ -39,11 +39,24 @@
 # Random Forest Ranking of all features listed above
 Initial thoughts: 
 * of the two "fun" features, temperature seems to rank upper middle while wind ranks pretty low.
-* accuracy around 52-53%.
+* interesting that rolling home run ranks at the bottom for both home and away.
 
 ![image](https://user-images.githubusercontent.com/89935499/208269406-93e4cbfc-6861-4578-9353-f4b8f1c899b3.png)
 
-## Performance metrics of all models
+## Plots
+### Violin plot of the predictor wind. I can see why it didn't perform well; there are several quite high outliers that don't provide any useful information to the model. 
+![Screen Shot 2022-12-17 at 3 51 43 PM](https://user-images.githubusercontent.com/89935499/208270553-fe6d0959-1217-4693-adf8-0ea1a0a56cdf.png)
+
+### Unweighted mean of response plot for the predictor home team home run. This was the bottom ranked feature. The red line does not appear to match the data very well at all. 
+![Screen Shot 2022-12-17 at 3 52 13 PM](https://user-images.githubusercontent.com/89935499/208270619-40afa333-e505-4da4-80db-fc2835eea479.png)
+
+### Histogram plot of predictor home walk-to-strikeout ratio (BB_K). This is the top ranked feature; the curves approximate the bars pretty well.
+![Screen Shot 2022-12-17 at 3 50 53 PM](https://user-images.githubusercontent.com/89935499/208270687-b638ab3f-4270-46ce-98ba-a967a91da5bd.png)
+
+### Violin plot of predictor home pitches thrown. This was the second highest ranking predictor; the plot covers the spread of the data quite well.
+![Screen Shot 2022-12-17 at 3 52 44 PM](https://user-images.githubusercontent.com/89935499/208270745-7d124c3c-2d7f-4923-88cc-53906e2abada.png)
+
+## Performance metrics of all models after using all predictors in model
 ### Logistic Regression 
 * Accuracy:  0.5317901234567901
 * Precision:  0.5450922818791947
