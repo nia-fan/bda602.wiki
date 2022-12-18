@@ -131,6 +131,13 @@ This did not yield any improvement in the model performance, so I dropped featur
 * home_startingPitcher_rolling (this feature probably doesn't make sense as a "rolling" stat anyway)
 * away_startingPitcher_rolling (this feature probably doesn't make sense as a "rolling" stat anyway)
 
+## Correlation matrix after dropping highly correlated features
+![Screen Shot 2022-12-17 at 5 34 20 PM](https://user-images.githubusercontent.com/89935499/208276975-b20577d6-959d-4aba-8d7c-9e00c5a41c6e.png)
+
+## Linear regression plot of two most highly correlated features after aforementioned predictor drops
+![Screen Shot 2022-12-17 at 5 34 36 PM](https://user-images.githubusercontent.com/89935499/208277096-084e9d3a-8cf5-47b8-8972-1b3e95370ff1.png)
+
+
 
 
 
