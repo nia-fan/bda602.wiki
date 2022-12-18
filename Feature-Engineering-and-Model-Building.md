@@ -119,7 +119,7 @@ After examining highly correlated features, the following were dropped due to hi
 * away_HR_H_rolling
 * home_HR_H_rolling
 
-This did not yield any improvement in the model performance, so I dropped features that were correlated with another feature > 85% and were the lower ranking feature of the pair: 
+This did not yield any improvement in the model performance, so I dropped features that were correlated with another feature > 82% and were the lower ranking feature of the pair: 
 * home_OBP_rolling
 * away_OBP_rolling
 * home_HR_HomeRun_Diff
