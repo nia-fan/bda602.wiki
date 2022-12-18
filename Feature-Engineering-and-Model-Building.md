@@ -64,7 +64,9 @@ This is likely the top ranked feature because the walk-to-strikeout ratio is a p
 My reasoning for why this is a good predictor is that by nature, it is kind of the inverse of the home run stat. There will be many pitches thrown by both teams in every game, and of course more pitches thrown likely indicates that the team doing the pitching is probably doing well because they are going through the lineup of the other team quickly.
 ![Screen Shot 2022-12-17 at 3 52 44 PM](https://user-images.githubusercontent.com/89935499/208270745-7d124c3c-2d7f-4923-88cc-53906e2abada.png)
 
-## Performance metrics of all models after using all predictors in model
+## Model Building
+The following four models were built to predict the categorical response: logistic regression, random forest classifier, support vector classifier, naive bayes classifier
+### Performance metrics of all models after using all predictors in model
 ### Logistic Regression 
 * Accuracy:  0.5317901234567901
 * Precision:  0.5450922818791947
