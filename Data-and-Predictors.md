@@ -33,7 +33,7 @@ I first joined the game table and the team_batting_counts table and calculated t
 * StrikeOut
 * FieldError
 
-After this, I separated the features by home and away team. I joined the _game_ and _pitcher_counts_ tables to get pitcher information _(startingPitcher, pitchesThrown)_ and calculated the rolling average for the last 20 days. I separated the home and away team features for the pitcher stats, and created the final baseball stats table by joining the above batting and pitcher tables. 
+After this, I separated the features by home and away team. I joined the _game_ and _pitcher_counts_ tables to get pitcher information _(startingPitcher, pitchesThrown)_ and calculated the rolling average for the last 20 days. I separated the home and away team features for the pitcher stats, and created the final baseball stats table by joining the above batting and pitcher tables as well as the boxscore table. 
 After the initial analysis, I added temperature and wind as features, along with some differenced predictors (to be detailed more later). 
 
 Data cleaning notes: 
