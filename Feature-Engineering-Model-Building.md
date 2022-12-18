@@ -43,17 +43,25 @@ Initial thoughts:
 
 ![image](https://user-images.githubusercontent.com/89935499/208269406-93e4cbfc-6861-4578-9353-f4b8f1c899b3.png)
 
+## Correlation matrix of all features
+![Screen Shot 2022-12-17 at 4 12 13 PM](https://user-images.githubusercontent.com/89935499/208271573-17e779d7-357b-4079-95b6-76d1cda00a92.png)
+
+
 ## Plots
-### Violin plot of the predictor wind. I can see why it didn't perform well; there are several quite high outliers that don't provide any useful information to the model. 
+### Violin plot of the predictor wind. 
+I can see why it didn't perform well; there are several quite high outliers that don't provide any useful information to the model. I think wind doesn't perform as well as temperature because it can be considered a factor of temperature. Temperature as a whole can include information about the weather (freezing, raining, wind) whereas wind is just one component of that. I think the outliers didn't help, and I wonder if doing some additional preprocessing on this column would have yielded better performance as a predictor.
 ![Screen Shot 2022-12-17 at 3 51 43 PM](https://user-images.githubusercontent.com/89935499/208270553-fe6d0959-1217-4693-adf8-0ea1a0a56cdf.png)
 
-### Unweighted mean of response plot for the predictor home team home run. This was the bottom ranked feature. The red line does not appear to match the data very well at all. 
+### Unweighted mean of response plot for the predictor home team home run. This was the bottom ranked feature. 
+I would have thought that this would have more predictive power, but perhaps it is because home runs are not as common. [This](https://baseballtrainingworld.com/what-percentage-of-hits-are-home-runs-in-the-mlb/) site approximates that around 12% of hits are home runs. Similarly, users on [this forum](https://forums.operationsports.com/forums/mlb-2k/202100-mlb-average-hits-per-game.html) estimate that there are about 9-10 hits per team per game (that seems like a low number, but I guess it makes sense. A lot of the pitches are in a game are not hit) and a little over 1 home run per game on average. So, there are definitely games that there are no home runs and I think this impacts its predictive power. As indicated on the plot, the red line does not appear to match the data very well at all. 
 ![Screen Shot 2022-12-17 at 3 52 13 PM](https://user-images.githubusercontent.com/89935499/208270619-40afa333-e505-4da4-80db-fc2835eea479.png)
 
-### Histogram plot of predictor home walk-to-strikeout ratio (BB_K). This is the top ranked feature; the curves approximate the bars pretty well.
+### Histogram plot of predictor home walk-to-strikeout ratio (BB_K). This is the top ranked feature. 
+This is likely the top ranked feature because the walk-to-strikeout ratio is a pretty important pitcher stat and a good pitcher(s) having a good night is fundamental to the team's success. 
 ![Screen Shot 2022-12-17 at 3 50 53 PM](https://user-images.githubusercontent.com/89935499/208270687-b638ab3f-4270-46ce-98ba-a967a91da5bd.png)
 
 ### Violin plot of predictor home pitches thrown. This was the second highest ranking predictor; the plot covers the spread of the data quite well.
+My reasoning for why this is a good predictor is that by nature, it is kind of the inverse of the home run stat. There will be many pitches thrown by both teams in every game, and of course more pitches thrown likely indicates that the team doing the pitching is probably doing well because they are going through the lineup of the other team quickly.
 ![Screen Shot 2022-12-17 at 3 52 44 PM](https://user-images.githubusercontent.com/89935499/208270745-7d124c3c-2d7f-4923-88cc-53906e2abada.png)
 
 ## Performance metrics of all models after using all predictors in model
@@ -118,8 +126,8 @@ This did not yield any improvement in the model performance, so I dropped featur
 * away_HR_HomeRun_Diff
 * home_wOBA_SLG_Diff
 * away_wOBA_SLG_Diff
-* home_startingPitcher_rolling
-* away_startingPitcher_rolling
+* home_startingPitcher_rolling (this feature probably doesn't make sense as a "rolling" stat anyway)
+* away_startingPitcher_rolling (this feature probably doesn't make sense as a "rolling" stat anyway)
 
 
 
